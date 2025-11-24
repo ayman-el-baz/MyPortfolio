@@ -9,9 +9,8 @@ const projects = [
     image: "/projects/project1.png",
     tags: ["React", "Laravel", "MySQL"],
     demoUrl: "#",
-    githubUrl: "https://github.com/ayman-el-baz/Project-ecommerce",
+    githubUrl: "https://github.com/ayman-el-baz/e-commerce-verona-sud",
   },
-  
 ];
 
 export const ProjectsSection = () => {
@@ -20,15 +19,15 @@ export const ProjectsSection = () => {
       <div className="container mx-auto max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
           {" "}
-          Featured <span className="text-blue-700"> Projects </span>
+          Featured <span className="text-blue-800"> Projects </span>
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          this is my recent projects. this project was carefully
+          Here one of my recent projects. this project was carefully
           crafted with attention to detail, performance, and user experience.
         </p>
 
-        <div className="max-w-5xl mx-auto w-100 ">
+        <div className="w-full flex flex-wrap justify-center gap-8">
           {projects.map((project, key) => (
             <div
               key={key}
@@ -80,7 +79,7 @@ export const ProjectsSection = () => {
 
         <div className="text-center mt-12">
           <a
-            className="cosmic-button bg-blue-700 w-fit flex items-center mx-auto gap-2"
+            className="cosmic-button bg-blue-600 w-fit flex items-center mx-auto gap-2"
             target="_blank"
             href="https://github.com/ayman-el-baz"
           >

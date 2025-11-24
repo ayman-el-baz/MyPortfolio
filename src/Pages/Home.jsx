@@ -1,31 +1,33 @@
-import { AboutMe } from "../Components/AboutMe"
-import { ContactSection } from "../Components/ContactSection"
-import { Footer } from "../Components/Footer"
-import { HomeSection } from "../Components/HomeSection"
-import { Navbar } from "../Components/Navbar"
-import { ProjectsSection } from "../Components/ProjectsSection"
-import { SkillsSection } from "../Components/SkillsSection"
-import { StarBackground } from "../Components/StarBackground"
-import { ThemeToggle } from "../Components/ThemeToggle"
+import { Navbar } from "../components/Navbar";
+import { ThemeToggle } from "../components/ThemeToggle";
+import { StarBackground } from "@/components/StarBackground";
+import { HeroSection } from "../components/HeroSection";
+import { AboutSection } from "../components/AboutSection";
+import { SkillsSection } from "../components/SkillsSection";
+import { ProjectsSection } from "../components/ProjectsSection";
+import { ContactSection } from "../components/ContactSection";
+import { Footer } from "../components/Footer";
 
 export const Home = () => {
-  return <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
-
-    {/* Theme toggle */}
+  return (
+    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+      {/* Theme Toggle */}
       <ThemeToggle />
-    {/* background effects */}
-      <StarBackground/>
-    {/* NavBar */}
+      {/* Background Effects */}
+      <StarBackground />
+
+      {/* Navbar */}
       <Navbar />
-    {/* Main Content */}
+      {/* Main Content */}
       <main>
-        <HomeSection />
-        <AboutMe />
+        <HeroSection />
+        <AboutSection />
         <SkillsSection />
         <ProjectsSection />
         <ContactSection />
       </main>
-    {/* Footer */}
+      {/* Footer */}
       <Footer />
-  </div>
-}
+    </div>
+  );
+};

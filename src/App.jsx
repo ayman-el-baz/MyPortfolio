@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom"
-import { Home } from "./Pages/Home"
-import { NotFound } from "./Pages/NotFound"
+import { Home } from "./pages/Home"
+import { NotFound } from "./pages/NotFound"
 import { Toaster } from "./Components/ui/toaster"
 
 function App() {

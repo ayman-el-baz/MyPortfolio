@@ -6,11 +6,11 @@ export const Footer = () => {
       {" "}
       <p className="text-sm text-muted-foreground">
         {" "}
-        &copy; {new Date().getFullYear()} ElbazTech. All rights reserved.
+        &copy; {new Date().getFullYear()} AymanTech. All rights reserved.
       </p>
       <a
-        href="#home"
-        className="p-2 rounded-full bg-blue-800/10 hover:bg-blue-800/20 text-blue-800 transition-colors"
+        href="#hero"
+        className="p-2 rounded-full bg-primary/10 hover:bg-blue-800/20 text-blue-800 transition-colors"
       >
         <ArrowUp size={20} />
       </a>
